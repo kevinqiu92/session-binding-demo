@@ -1,0 +1,37 @@
+{
+  "name": "session-binding-middleware",
+  "version": "1.0.0",
+  "description": "IP and ASN session binding middleware for Node.js, similar to Okta's admin session protection",
+  "main": "session-binding-middleware.js",
+  "types": "session-binding-middleware.d.ts",
+  "scripts": {
+    "test": "node session-binding-middleware.test.js",
+    "demo": "node session-binding-demo.js",
+    "start": "node session-binding-demo.js"
+  },
+  "keywords": [
+    "session",
+    "security",
+    "middleware",
+    "express",
+    "ip-binding",
+    "asn",
+    "okta",
+    "session-hijacking",
+    "authentication"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "session-binding-middleware.js",
+    "session-binding-middleware.d.ts",
+    "README.md"
+  ]
+}
